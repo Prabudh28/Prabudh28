@@ -20,6 +20,7 @@ I turn messy financial and commercial data into pipelines, dashboards and decisi
 | [Databricks customer LTV lakehouse](https://github.com/Prabudh28/databricks-customer-ltv-lakehouse) | Medallion architecture on 1M+ transactions, RFM segmentation, spend prediction |
 | [Barclays liquidity risk analysis](https://github.com/Prabudh28/Barclays-Digital-Liquidity-Risk-Analysis) | Basel III LCR modelling, stress tests, digital risk recommendations |
 | [Retail sales ETL → PostgreSQL → Power BI](https://github.com/Prabudh28/retail-sales-etl-postgres-powerbi) | Cleaned 1.07M rows to 805k, £17.7M revenue analysed in SQL and Power BI |
+| [Finch Club: pub loyalty and AI menu platform](https://github.com/Prabudh28/finch-club) | Full-stack product: React PWA, Supabase Postgres with row-level security, PECR-compliant consent ledger, cohort and funnel analytics |
 | [Multi-agent RL for portfolio allocation](https://github.com/Prabudh28/marl-portfolio-optimisation) | MSc dissertation: MARL + MCP vs PPO and risk-based baselines |
 | [Akshara](https://github.com/Prabudh28/Akshara) | Web app: handwriting tutor for children learning Kannada and English |
 
