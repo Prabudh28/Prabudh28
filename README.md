@@ -2,7 +2,7 @@
 
 **Data & Business Analyst** · MSc FinTech with Business Analytics (Distinction), University of Westminster · London, UK
 
-1.5 years as an Operations Analyst at Colt Technology Services, automating billing and reconciliation across three EU regions with Python, Oracle and SAP (30% less manual work, 99% SLA accuracy).
+1.5 years as a Data Analyst at Colt Technology Services, automating billing and reconciliation across three EU regions with Python, Oracle and SAP (30% less manual work, 99% SLA accuracy).
 
 I turn messy financial and commercial data into pipelines, dashboards and decisions.
 
